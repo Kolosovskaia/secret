@@ -1,8 +1,8 @@
 ## Secrets — гипотеза развития продукта
 
-Тестовое задание Senior PM: изучить [secrets-online.ru](https://secrets-online.ru), сформулировать гипотезу развития, спроектировать MVP и эксперимент, который проверяет её **за 24 часа и минимальный бюджет**.
+Тестовое задание: изучить [secrets-online.ru](https://secrets-online.ru), сформулировать гипотезу развития, спроектировать MVP и эксперимент, который проверяет её **за 24 часа и минимальный бюджет**.
 
-### → Начать здесь: [one-pager (HTML)](superpowers/specs/2026-04-19-secrets-l1-onepager.html) · [PDF](superpowers/specs/2026-04-19-secrets-l1-onepager.pdf)
+### → Начать здесь: [one-pager (рендер)](https://kolosovskaia.github.io/secret/) · [HTML-исходник](superpowers/specs/2026-04-19-secrets-l1-onepager.html) · [PDF](superpowers/specs/2026-04-19-secrets-l1-onepager.pdf)
 
 Главный артефакт. A4 landscape, 2 минуты на чтение. Содержит: текущую ситуацию, гипотезу, дизайн эксперимента, бюджет, экономику зелёного сценария и правила решения (🟢/🟡/🔴).
 
